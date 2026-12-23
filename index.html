@@ -20,15 +20,46 @@ h1{font-size:2rem;margin:8px 0}h2{font-size:1.5rem;margin-bottom:14px}
 .preco{font-size:2.8rem;font-weight:700;color:var(--verde)}
 ul{list-style:none;padding:0;text-align:left;margin-top:8px}li::before{content:"✓ ";color:var(--verde);font-weight:800}
 details{background:#fff;border-radius:12px;padding:12px;margin-top:8px;text-align:left}summary{font-weight:800;cursor:pointer}
-dialog{border:0;border-radius:20px;padding:22px;width:min(92vw,380px);text-align:center;color:var(--azul)}
-dialog::backdrop{background:#000a}
-#roda{width:220px;height:220px;border-radius:50%;margin:14px auto 0;border:8px solid var(--azul);background:conic-gradient(var(--sol) 0 60deg,var(--verm) 0 120deg,var(--verde) 0 180deg,var(--sol) 0 240deg,var(--verm) 0 300deg,var(--verde) 0);transition:transform 3.5s cubic-bezier(.15,.8,.2,1)}
-.seta{font-size:1.6rem;margin-bottom:-22px;position:relative}
+dialog::backdrop{background:#000c}
 .link{background:none;border:0;text-decoration:underline;color:inherit;margin-top:16px;cursor:pointer;display:inline-block}
 .card{background:#fff;border-radius:14px;padding:14px;margin-top:10px;text-align:left;box-shadow:0 2px 8px #0001}
 .trilho{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:12px 0;padding-bottom:8px}.trilho .foto{flex:0 0 80%;scroll-snap-align:center}
-html{scroll-behavior:smooth}body{padding-bottom:74px}.fixo{position:fixed;bottom:10px;left:5%;width:90%;background:var(--verm);color:#fff;font-weight:800;border-radius:30px;padding:13px;text-decoration:none}
+html{scroll-behavior:smooth}
 .trilho .foto:has(img[src*="pag"]){aspect-ratio:3/4;flex-basis:65%}
+dialog{background:radial-gradient(circle at top,#d42029,#8c1117);color:#fff;border:3px solid var(--sol);border-radius:22px;width:min(94vw,440px);padding:30px 18px 22px}
+.x{position:absolute;top:10px;right:10px;width:32px;height:32px;border:0;border-radius:50%;background:#fff3;color:#fff;cursor:pointer}
+.selo{display:inline-block;background:var(--sol);color:#4a0a0d;border-radius:20px;padding:3px 14px;font-weight:800;font-size:.75rem;text-transform:uppercase;margin-bottom:10px}
+.caixa{position:relative;width:272px;height:272px;margin:18px auto}
+.seta{position:absolute;left:50%;top:-12px;margin-left:-16px;border:16px solid transparent;border-top:28px solid var(--sol);border-bottom:0;z-index:2;filter:drop-shadow(0 2px 2px #0008)}
+#roda{position:relative;width:272px;height:272px;border-radius:50%;border:5px solid var(--sol);outline:3px solid #690b10;overflow:hidden;background:repeating-conic-gradient(from -30deg,#0000 0 59.4deg,#fff 0 60deg),conic-gradient(from -30deg,#166534 0 60deg,#c81d25 0 120deg,#fbbf24 0 180deg,#8c1117 0 240deg,#15803d 0 300deg,#690b10 0);transition:transform 3.5s cubic-bezier(.15,.8,.2,1)}
+#roda span{position:absolute;left:50%;top:50%;width:96px;margin:-13px 0 0;padding-left:0;transform-origin:0 50%;transform:rotate(calc(var(--a) - 90deg)) translateX(32px);font:700 11px/13px Fredoka,sans-serif;text-align:center;color:#fff}
+#roda span:nth-child(3){color:#4a0a0d}
+#centro{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px;border-radius:50%;background:var(--sol);border:4px solid #fff;color:#4a0a0d;font:700 12px Fredoka,sans-serif;cursor:pointer}
+.ouro{width:100%;border:0;border-radius:16px;background:var(--sol);color:#4a0a0d;font:700 1rem Fredoka,sans-serif;text-transform:uppercase;padding:16px;box-shadow:0 5px 0 #c98a00;cursor:pointer}
+#premio .link{display:block}
+body>section{max-width:none;padding:52px max(18px,calc(50% - 260px));background:linear-gradient(#fdf0cc,#fffaf0 70px)}
+body>section:nth-of-type(even){background:linear-gradient(#fffaf0,#fdf0cc 70px)}
+body>section:first-of-type{background:#fffaf0;padding-top:20px}
+body>section#planos{background:linear-gradient(#fffaf0 0,#c81d25 110px,#8c1117);color:#fff;padding:130px max(12px,calc(50% - 370px)) 60px}
+body>section#planos+section{background:linear-gradient(#8c1117 0,#fdf0cc 110px);padding-top:130px}
+.planos{display:grid;gap:26px;margin-top:22px}@media(min-width:640px){.planos{grid-template-columns:1fr 1fr}}
+#planos .plano{position:relative;display:flex;flex-direction:column;background:#7a0e14;border:2px solid #fff4;border-radius:22px;padding:28px 16px 20px;margin:0;box-shadow:0 10px 24px #0005}
+#planos .top{background:#690b10;border:4px solid var(--sol)}
+.tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--sol);color:#4a0a0d;border-radius:10px;padding:3px 14px;font:700 .8rem Fredoka,sans-serif;text-transform:uppercase}
+#planos h3{font-size:1.35rem;text-transform:uppercase}.top h3{color:var(--sol)}
+#planos li{margin-top:6px}#planos li::before{color:#6ee7a8}
+.mosaico{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin-top:12px;border-radius:10px;overflow:hidden;background:#fff;padding:3px}.mosaico img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.bonus{border:1px solid var(--sol);border-radius:10px;padding:10px;margin-top:8px;text-align:left;font-size:.9rem;font-weight:800}.bonus em{background:var(--sol);color:#4a0a0d;border-radius:4px;padding:0 6px;font-style:normal;font-size:.7rem;margin-right:4px}
+.base{margin-top:auto;padding-top:22px}#planos .preco{color:#6ee7a8}
+#planos .btn{border-radius:16px;text-transform:uppercase;font-size:1rem;background:linear-gradient(#22c55e,#15803d)}
+body>section#planos{background:linear-gradient(#fffaf0,#fdf0cc 70px);color:var(--azul);padding:52px max(12px,calc(50% - 370px))}
+body>section#planos+section{background:linear-gradient(#fdf0cc,#fffaf0 70px);padding-top:52px}
+#planos .plano{background:#fff;border:2px solid #d9cba5;box-shadow:0 8px 20px #0001}
+#planos .top{background:#fff;border:4px solid var(--sol)}
+.top h3{color:var(--azul)}#planos li::before,#planos .preco{color:var(--verde)}
+.mosaico{border:1px solid #e6dcc2}
+.capinha{display:block;width:60%;margin:14px auto 4px;border:1px solid #e6dcc2;border-radius:10px}
+.bonus i{font-style:normal;margin-right:6px}
 @media(prefers-reduced-motion:reduce){#roda{transition:none}}
 </style>
 </head>
@@ -47,17 +78,24 @@ html{scroll-behavior:smooth}body{padding-bottom:74px}.fixo{position:fixed;bottom
 <section><h2>O que vem no Completo</h2><div class="card"><b>🎨 100 obras para colorir</b><p>Desenho numerado, quadro original, cores e história.</p></div><div class="card"><b>🎓 Diploma de pequeno artista</b><p>Para comemorar cada conquista.</p></div><div class="card"><b>🖼️ Kit de exposição em casa</b><p>Plaquinhas, convite e cartaz para transformar a sala em galeria.</p></div><div class="card"><b>🏅 Medalhas para imprimir</b><p>Para recortar e usar a cada etapa.</p></div></section>
 <section id="planos">
   <h2>Escolha seu pacote</h2>
+  <div class="planos">
   <div class="plano">
-    <h3>Básico</h3><div class="preco">R$ 10,00</div>
-    <ul><li>30 obras para colorir</li><li>Entrega imediata em PDF</li><li>Imprima quantas vezes quiser</li></ul>
-    <button class="btn" id="basico">Escolher o Básico</button>
+    <h3>Pacote Básico</h3>
+    <ul><li>30 obras para colorir</li><li>Arquivos em PDF prontos para imprimir</li><li>Imprima quantas vezes quiser</li><li>Entrega imediata</li></ul>
+    <div class="base"><div class="preco">R$ 10,00</div>
+    <button class="btn" id="basico">Escolher pacote básico</button></div>
   </div>
   <div class="plano top">
-    <h3>Completo, o mais vantajoso</h3><div class="preco">R$ 27,00</div>
-    <ul><li>100 obras para colorir</li><li>Diploma de pequeno artista</li><li>Kit de exposição em casa</li><li>Medalhas para imprimir</li></ul>
-    <a class="btn" data-link="completo">Quero o Completo</a>
+    <span class="tag">⭐ Mais completo</span>
+    <h3>Pack Completo</h3>
+    <img class="capinha" src="pag1.jpg" alt="Mona Lisa para colorir" onerror="this.remove()">
+    <ul><li>100 obras para colorir</li><li>Arquivos em PDF prontos para imprimir</li><li>Imprima quantas vezes quiser</li><li>Entrega imediata</li></ul>
+    <div class="bonus"><i>🎁</i> <em>BÔNUS 1</em> Diploma de pequeno artista</div><div class="bonus"><i>🎁</i> <em>BÔNUS 2</em> Kit de exposição em casa</div><div class="bonus"><i>🎁</i> <em>BÔNUS 3</em> Medalhas para imprimir</div>
+    <div class="base"><div class="preco">R$ 27,00</div>
+    <a class="btn" data-link="completo">Quero o pack completo →</a></div>
   </div>
-  <p style="margin-top:16px">Pagamento único, com garantia de 7 dias.</p>
+  </div>
+  <p style="margin-top:18px">Pagamento único, com garantia de 7 dias.</p>
 </section>
 <section><h2>Quando usar</h2><div class="card"><b>Dia de chuva</b><p>Imprima uma página e a tarde vira ateliê.</p></div><div class="card"><b>Férias e casa dos avós</b><p>Atividade pronta na gaveta.</p></div><div class="card"><b>Na sala de aula</b><p>Cada aluno faz a sua versão da obra.</p></div><a class="btn" href="#planos">Quero as obras para colorir</a></section>
 <section>
@@ -68,20 +106,22 @@ html{scroll-behavior:smooth}body{padding-bottom:74px}.fixo{position:fixed;bottom
   <details><summary>Posso imprimir de novo?</summary>Sim, quantas vezes quiser.</details>
   <details><summary>É mensalidade?</summary>Não. Você paga uma vez.</details>
 </section>
-<a class="fixo" href="#planos">Garantir minhas obras</a>
 
 <dialog id="pop">
+  <button class="x" id="fechar" aria-label="Fechar">✕</button>
   <div id="giro">
-    <h2>Gire e libere um presente</h2>
-    <div class="seta">▼</div><div id="roda"></div>
-    <button class="btn" id="girar">Girar a roleta</button>
+    <p class="selo">🎁 Presente surpresa liberado!</p>
+    <h2>Gire a Roleta Mágica antes de finalizar!</h2>
+    <p>Gire para desbloquear um <b>super desconto no Pacote Completo + bônus</b>.</p>
+    <div class="caixa"><i class="seta"></i><div id="roda"><span style="--a:0deg">10%<br>DE DESCONTO</span><span style="--a:60deg">GIRE<br>DE NOVO</span><span style="--a:120deg">COMPLETO<br>R$ 17</span><span style="--a:180deg">5%<br>DE DESCONTO</span><span style="--a:240deg">BÔNUS<br>SURPRESA</span><span style="--a:300deg">QUASE LÁ!</span></div><button id="centro">GIRAR</button></div>
+    <button class="ouro" id="girar">🎡 Girar Roleta Mágica agora</button>
   </div>
   <div id="premio" hidden>
     <h2>Você liberou o Completo por R$ 17,00</h2>
     <p>Por R$ 7,00 a mais que o Básico, leve as 100 obras e os bônus.</p>
     <a class="btn" data-link="desconto">Quero o Completo por R$ 17,00</a>
+    <a class="link" data-link="basico" href="#">Continuar com o Básico de R$ 10,00</a>
   </div>
-  <a class="link" data-link="basico" href="#">Continuar com o Básico de R$ 10,00</a>
 </dialog>
 
 <script>
@@ -95,11 +135,12 @@ document.querySelectorAll('[data-link]').forEach(a => {
 });
 basico.onclick = () => pop.showModal();
 pop.onclick = e => { if (e.target === pop) pop.close(); };
-girar.onclick = () => {
-  girar.disabled = true;
-  roda.style.transform = 'rotate(1770deg)';
+girar.onclick = centro.onclick = () => {
+  girar.disabled = centro.disabled = true;
+  roda.style.transform = 'rotate(1680deg)';
   setTimeout(() => { giro.hidden = true; premio.hidden = false; }, 3700);
 };
+fechar.onclick = () => pop.close();
 </script>
 </body>
 </html>
